@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-labelledby="title desc">
+  <title id="title">AI 에이전트 강의 추상 이미지</title>
+  <desc id="desc">서로 연결된 화면과 에이전트 노드를 표현한 파란 추상 일러스트</desc>
+  <rect width="500" height="300" rx="24" fill="#A8CADB"/>
+  <circle cx="410" cy="68" r="38" fill="#F4D979"/>
+  <path d="M52 230C95 176 132 158 178 174C224 190 253 139 292 104C331 69 383 75 448 42" fill="none" stroke="#F6F4EB" stroke-width="18" stroke-linecap="round" opacity=".78"/>
+  <rect x="62" y="70" width="214" height="150" rx="16" fill="#1F2D3A"/>
+  <rect x="78" y="88" width="182" height="112" rx="8" fill="#F6F4EB"/>
+  <circle cx="102" cy="112" r="7" fill="#F3CA57"/>
+  <circle cx="124" cy="112" r="7" fill="#88A692"/>
+  <circle cx="146" cy="112" r="7" fill="#4F87AB"/>
+  <path d="M102 144H216M102 162H188M102 180H236" fill="none" stroke="#93A5AF" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="342" cy="128" r="58" fill="#4F87AB"/>
+  <circle cx="342" cy="128" r="29" fill="#F6F4EB"/>
+  <path d="M342 128L342 70M342 128L400 128M342 128L301 169M342 128L294 90" fill="none" stroke="#F6F4EB" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="342" cy="70" r="12" fill="#F3CA57"/>
+  <circle cx="400" cy="128" r="12" fill="#88A692"/>
+  <circle cx="301" cy="169" r="12" fill="#F3CA57"/>
+  <circle cx="294" cy="90" r="12" fill="#F6F4EB"/>
+</svg>

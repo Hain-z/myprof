@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" role="img" aria-labelledby="title desc">
+  <title id="title">물류 자율주행 로봇 추상 이미지</title>
+  <desc id="desc">자율 이동 로봇과 물류 거점을 표현한 초록 추상 일러스트</desc>
+  <rect width="500" height="300" rx="24" fill="#9EB4A5"/>
+  <path d="M38 72H462M38 132H462M38 192H462M38 252H462" fill="none" stroke="#F6F4EB" stroke-width="2" opacity=".35"/>
+  <path d="M92 36V264M152 36V264M212 36V264M272 36V264M332 36V264M392 36V264" fill="none" stroke="#F6F4EB" stroke-width="2" opacity=".35"/>
+  <rect x="58" y="58" width="132" height="154" rx="18" fill="#1F2D3A"/>
+  <rect x="76" y="78" width="96" height="52" rx="10" fill="#F6F4EB"/>
+  <rect x="76" y="142" width="96" height="52" rx="10" fill="#4F87AB"/>
+  <circle cx="124" cy="104" r="9" fill="#F3CA57"/>
+  <circle cx="124" cy="168" r="9" fill="#F6F4EB"/>
+  <g transform="translate(246 68)">
+    <rect x="0" y="48" width="178" height="112" rx="56" fill="#F6F4EB"/>
+    <rect x="34" y="18" width="110" height="82" rx="32" fill="#1F2D3A"/>
+    <circle cx="68" cy="59" r="9" fill="#F3CA57"/>
+    <circle cx="110" cy="59" r="9" fill="#A8CADB"/>
+    <rect x="20" y="126" width="138" height="42" rx="21" fill="#4F87AB"/>
+    <circle cx="54" cy="168" r="18" fill="#1F2D3A"/>
+    <circle cx="124" cy="168" r="18" fill="#1F2D3A"/>
+  </g>
+  <path d="M198 238C220 218 236 212 260 212" fill="none" stroke="#F3CA57" stroke-width="12" stroke-linecap="round"/>
+</svg>
